@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_auslogics-boostspeed-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Auslogics BoostSpeed 2026 is the current Windows release of Auslogics's long-running PC maintenance suite, version 15.0.1.1, published on 21 December 2026 as a 44.1 MB installer. The app opens on a dashboard with the machine's health score, the last scan date, a next-scan recommendation and a single Resolve All button. Under the dashboard sits a navigation bar with My Dashboard, My Scanner, CleanUp, Optimize and Protect tabs, plus a Windows 11 Tweaks panel for common settings.
@@ -22,7 +22,7 @@ BoostSpeed gathers more than 20 tools in one window: junk and browser cache clea
 ![Auslogics BoostSpeed scanner window with CleanUp, Optimize and Protect categories](screenshots/auslogics_boostspeed_2026_scanner.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_auslogics-boostspeed-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -108,7 +108,7 @@ Yes. Defragmentation is meant for mechanical disks, and the suite detects SSDs a
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_auslogics-boostspeed-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
